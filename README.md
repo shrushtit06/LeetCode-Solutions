@@ -66,6 +66,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/shrushtit06/LeetCode-Solutions/tree/master/0048-rotate-image) |
+| [0070-climbing-stairs](https://github.com/shrushtit06/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/shrushtit06/LeetCode-Solutions/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
@@ -93,6 +94,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/shrushtit06/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/shrushtit06/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/shrushtit06/LeetCode-Solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/shrushtit06/LeetCode-Solutions/tree/master/0119-pascals-triangle-ii) |
 ## Quicksort
@@ -103,4 +105,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/shrushtit06/LeetCode-Solutions/tree/master/0075-sort-colors) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/shrushtit06/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
